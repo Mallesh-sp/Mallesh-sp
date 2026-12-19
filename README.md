@@ -2,8 +2,6 @@
 
 [**Portfolio ↗**](https://mallesh-sp-portfolio.navywand128.chatgpt.site/) · [Resume (PDF)](docs/assets/Mallesh-SP-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/) · [Email](mailto:malleshsp162@gmail.com)
 
-<img align="right" width="122" src="docs/assets/mallesh-sp.webp" alt="Mallesh SP">
-
 ## Hi, I’m Mallesh SP
 
 I build web applications and focus on **Java, REST APIs and MySQL**. I designed the database for a legal AI assistant and worked on a booking system where customers, providers and admins follow the same request from different screens.
