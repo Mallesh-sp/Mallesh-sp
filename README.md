@@ -4,6 +4,8 @@
 
 ## Hi, I'm Mallesh
 
+<img align="right" width="140" src="docs/assets/mallesh-sp.webp" alt="Mallesh SP">
+
 I'm a third-year Information Technology student at **M. Kumarasamy College of Engineering**, Karur (2024–2028). I'm looking for an entry-level Java backend or full-stack development role.
 
 I like working on the logic behind everyday interactions. On LocalLink, a single booking had to make sense to a customer, a service provider and an administrator. That got me interested in database transactions and a question I'm exploring with Spring Boot and MySQL — how can we stop two customers from reserving the same slot?
@@ -39,14 +41,20 @@ I built the dashboard software for our team. Operators can compare temperature, 
 
 ## Technical skills
 
-| Area | Skills |
-| --- | --- |
-| Languages | Java, Python, JavaScript, SQL |
-| Backend | Node.js, Express.js, REST APIs, JDBC |
-| Database | MySQL, joins, subqueries, CRUD operations, transactions |
-| Frontend | React, HTML, CSS, Tailwind CSS |
-| Tools | Git, GitHub, Eclipse, VS Code |
-| Currently practising | Spring Boot, Java collections, multithreading, exception handling |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Languages</strong><br><br><img src="https://skillicons.dev/icons?i=java,python,js&amp;theme=dark" height="36" alt="Java, Python, JavaScript"></td>
+<td width="50%" valign="top"><strong>Frontend</strong><br><br><img src="https://skillicons.dev/icons?i=html,css,react,tailwind&amp;theme=dark" height="36" alt="HTML, CSS, React, Tailwind CSS"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Backend</strong><br><br><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="36" alt="Node.js, Express.js"></td>
+<td width="50%" valign="top"><strong>Databases</strong><br><br><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="36" alt="MySQL"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Developer tools</strong><br><br><img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode&amp;theme=dark" height="36" alt="Git, GitHub, Eclipse, VS Code"></td>
+<td width="50%" valign="top"><strong>Learning &amp; practice</strong><br><br><img src="https://skillicons.dev/icons?i=spring,java&amp;theme=dark" height="36" alt="Spring Boot, Java"></td>
+</tr>
+</table>
 
 ## Experience
 
