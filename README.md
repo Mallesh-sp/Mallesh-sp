@@ -50,15 +50,15 @@ I built the **web dashboard** for a team project that turns poultry waste into o
 ## Technical skills
 
 <table>
-<tr><th align="left">Languages</th><th align="left">Frontend</th><th align="left">Backend</th></tr>
-<tr><td align="center" rowspan="3"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" height="34" alt="Java" title="Java"><br><br><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" height="34" alt="Python" title="Python"><br><br><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" height="34" alt="JavaScript" title="JavaScript"></td><td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind&amp;theme=dark" height="34" alt="HTML, CSS, React, Tailwind CSS" title="HTML, CSS, React, Tailwind CSS"></td><td><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="34" alt="Node.js, Express.js" title="Node.js, Express.js"></td></tr>
-<tr><th align="left">Databases</th><th align="left">Developer tools</th></tr>
-<tr><td><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="34" alt="MySQL" title="MySQL"></td><td><img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode&amp;theme=dark" height="34" alt="Git, GitHub, Eclipse, VS Code" title="Git, GitHub, Eclipse, VS Code"></td></tr>
+<tr><th align="left">Languages</th><td><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" height="34" alt="Java" title="Java"> &nbsp; <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" height="34" alt="Python" title="Python"> &nbsp; <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" height="34" alt="JavaScript" title="JavaScript"></td></tr>
+<tr><th align="left">Frontend</th><td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind&amp;theme=dark" height="34" alt="HTML, CSS, React, Tailwind CSS" title="HTML, CSS, React, Tailwind CSS"></td></tr>
+<tr><th align="left">Backend</th><td><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="34" alt="Node.js, Express.js" title="Node.js, Express.js"></td></tr>
+<tr><th align="left">Databases</th><td><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="34" alt="MySQL" title="MySQL"></td></tr>
+<tr><th align="left">Developer tools</th><td><img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode&amp;theme=dark" height="34" alt="Git, GitHub, Eclipse, VS Code" title="Git, GitHub, Eclipse, VS Code"></td></tr>
+<tr><th align="left">Learning &amp; practice</th><td><img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" height="34" alt="Spring Boot" title="Spring Boot"></td></tr>
 </table>
 
-### Learning & practice
-
-<img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" height="34" alt="Spring Boot" title="Spring Boot"> &nbsp; **How do you prevent two customers from booking the same slot?**
+**How do you prevent two customers from booking the same slot?**
 
 That question came out of my work on LocalLink. I’m exploring how Spring Boot and MySQL transactions can handle two requests arriving at the same time.
 
