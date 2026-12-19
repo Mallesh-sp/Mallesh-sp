@@ -1,67 +1,73 @@
 [![Mallesh SP · Java Backend Developer · Karur, India](profile.gif)](https://mallesh-sp-portfolio.navywand128.chatgpt.site/)
 
-[**Explore my 3D portfolio ↗**](https://mallesh-sp-portfolio.navywand128.chatgpt.site/) · [Resume (PDF)](docs/assets/Mallesh-SP-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/) · [Email](mailto:malleshsp162@gmail.com)
+[**Portfolio ↗**](https://mallesh-sp-portfolio.navywand128.chatgpt.site/) · [Resume (PDF)](docs/assets/Mallesh-SP-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/) · [Email](mailto:malleshsp162@gmail.com)
 
-## Hi, I'm Mallesh
+<img align="right" width="122" src="docs/assets/mallesh-sp.webp" alt="Mallesh SP">
 
-<img align="right" width="140" src="docs/assets/mallesh-sp.webp" alt="Mallesh SP">
+## Hi, I’m Mallesh SP
 
-I'm a third-year Information Technology student at **M. Kumarasamy College of Engineering**, Karur (2024–2028). I'm looking for an entry-level Java backend or full-stack development role.
+I build web applications and focus on **Java, REST APIs and MySQL**. I designed the database for a legal AI assistant and worked on a booking system where customers, providers and admins follow the same request from different screens.
 
-I like working on the logic behind everyday interactions. On LocalLink, a single booking had to make sense to a customer, a service provider and an administrator. That got me interested in database transactions and a question I'm exploring with Spring Boot and MySQL — how can we stop two customers from reserving the same slot?
+I’m studying Information Technology at **M. Kumarasamy College of Engineering**, Karur, graduating in **2028**. I’m open to **Java backend and full-stack developer roles**.
 
-## Competition results
+<br clear="right">
 
-- **TCS CodeVita Season 13** — Global rank **2,872** among 146,922 participants. [Certificate](docs/certificates/codevita.webp)
-- **Code Vault Hackathon** — Our team placed **5th** among 85+ teams at TechByte Summit ’26. [Participation certificate](docs/certificates/techbyte.webp)
+| TCS CodeVita · Season 13 | Code Vault · TechByte Summit ’26 |
+| --- | --- |
+| **Global rank 2,872** out of 146,922 participants · [Top 2%](docs/certificates/codevita.webp) | **5th place** among 85+ teams · [Participation certificate](docs/certificates/techbyte.webp) |
 
-## Selected work
+## Selected projects
 
-### [NYTRIX AI ↗](https://nytrix-ai.netlify.app/)
+### NYTRIX AI · Legal research assistant
 
-[![NYTRIX AI legal intelligence homepage](docs/assets/project-screens/nytrix.webp)](https://nytrix-ai.netlify.app/)
+I connected a React interface to an AI service through **Node.js and Express REST APIs** and designed the **MySQL schema**. Users can ask a legal question, review the response and look up courts and lawyers.
 
-I connected the React interface to the AI assistant through Node.js and Express REST endpoints and designed the MySQL schema. The application helps users explore legal questions, search for courts and find lawyers.
+[**Live demo ↗**](https://nytrix-ai.netlify.app/) · [Sample AI conversation (PDF)](docs/assets/Nytrix-AI-Sample-Chat.pdf) · [Court search](docs/assets/project-screens/nytrix-courts.webp) · [Admin dashboard](docs/assets/project-screens/nytrix-admin-dashboard.webp)
 
-[Sample AI conversation (PDF)](docs/assets/Nytrix-AI-Sample-Chat.pdf) · [Court search](docs/assets/project-screens/nytrix-courts.webp) · [Admin dashboard](docs/assets/project-screens/nytrix-admin-dashboard.webp)
+### LocalLink · Service booking
 
-### [LocalLink ↗](https://mallesh-locallink.vercel.app/)
+I worked on the booking flow from choosing a provider and time slot to tracking a request. The challenge was keeping the booking status clear across **customer, provider and admin views**.
 
-I worked on the booking flow from service selection to request tracking. Customers can compare providers, pick a time and follow their booking. Providers and admins manage requests through separate views.
-
-[Source code](https://github.com/mallesh-sp/locallink) · [Booking flow](docs/assets/project-screens/booking.webp) · [Architecture](docs/assets/locallink-architecture.webp)
+[**Live demo ↗**](https://mallesh-locallink.vercel.app/) · [Source code](https://github.com/mallesh-sp/locallink) · [Booking flow](docs/assets/project-screens/booking.webp) · [Architecture](docs/assets/locallink-architecture.webp)
 
 ### AgriCycle AI · Team project
 
-**AI-Driven Solar-Powered IoT System for Smart Poultry Waste Management and Organic Fertilizer Production**
-
-I built the dashboard software for our team. Operators can compare temperature, moisture, pH and gas readings with past trends and check the compost maturity stage predicted by the team's Random Forest model.
+I built the **web dashboard** for a team project that turns poultry waste into organic fertilizer. Operators can compare temperature, moisture, gas and pH readings over time and see whether the team’s Random Forest model classifies the compost as immature, active or mature.
 
 [Dashboard](docs/assets/project-screens/agricycle-overview.webp) · [Monitoring](docs/assets/project-screens/agricycle-live-monitoring.webp) · [History](docs/assets/project-screens/agricycle-analytics.webp)
+
+<details>
+<summary><strong>View project screenshots</strong></summary>
+
+[![NYTRIX AI legal intelligence homepage](docs/assets/project-screens/nytrix.webp)](https://nytrix-ai.netlify.app/)
+
+[![LocalLink service directory](docs/assets/project-screens/providers.webp)](https://mallesh-locallink.vercel.app/)
+
+![AgriCycle AI dashboard](docs/assets/project-screens/agricycle-overview.webp)
+
+</details>
 
 ## Technical skills
 
 <table>
-<tr>
-<td width="50%" valign="top"><strong>Languages</strong><br><br><img src="https://skillicons.dev/icons?i=java,python,js&amp;theme=dark" height="36" alt="Java, Python, JavaScript"></td>
-<td width="50%" valign="top"><strong>Frontend</strong><br><br><img src="https://skillicons.dev/icons?i=html,css,react,tailwind&amp;theme=dark" height="36" alt="HTML, CSS, React, Tailwind CSS"></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>Backend</strong><br><br><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="36" alt="Node.js, Express.js"></td>
-<td width="50%" valign="top"><strong>Databases</strong><br><br><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="36" alt="MySQL"></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>Developer tools</strong><br><br><img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode&amp;theme=dark" height="36" alt="Git, GitHub, Eclipse, VS Code"></td>
-<td width="50%" valign="top"><strong>Learning &amp; practice</strong><br><br><img src="https://skillicons.dev/icons?i=spring,java&amp;theme=dark" height="36" alt="Spring Boot, Java"></td>
-</tr>
+<tr><th align="left">Languages</th><th align="left">Frontend</th><th align="left">Backend</th></tr>
+<tr><td align="center" rowspan="3"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" height="34" alt="Java" title="Java"><br><br><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" height="34" alt="Python" title="Python"><br><br><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" height="34" alt="JavaScript" title="JavaScript"></td><td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind&amp;theme=dark" height="34" alt="HTML, CSS, React, Tailwind CSS" title="HTML, CSS, React, Tailwind CSS"></td><td><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="34" alt="Node.js, Express.js" title="Node.js, Express.js"></td></tr>
+<tr><th align="left">Databases</th><th align="left">Developer tools</th></tr>
+<tr><td><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="34" alt="MySQL" title="MySQL"></td><td><img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode&amp;theme=dark" height="34" alt="Git, GitHub, Eclipse, VS Code" title="Git, GitHub, Eclipse, VS Code"></td></tr>
 </table>
+
+### Learning & practice
+
+<img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" height="34" alt="Spring Boot" title="Spring Boot"> &nbsp; **How do you prevent two customers from booking the same slot?**
+
+That question came out of my work on LocalLink. I’m exploring how Spring Boot and MySQL transactions can handle two requests arriving at the same time.
 
 ## Experience
 
 **Full Stack Development Intern · Sensan India Projects Private Limited**  
 5–20 June 2026 · [Internship certificate](docs/certificates/sensan-internship.jpg)
 
-I completed project-based development tasks, followed the team's coding standards and practised breaking down application requirements into smaller implementation steps.
+During my project-based internship, I broke application requirements into smaller development tasks and implemented them following the team’s coding standards.
 
 <details>
 <summary><strong>Courses, workshops and hackathons</strong></summary>
@@ -78,6 +84,6 @@ I completed project-based development tasks, followed the team's coding standard
 
 </details>
 
-## Get in touch
+## Let’s connect
 
-I'm interested in Java backend work, database design and full-stack projects. [Email me](mailto:malleshsp162@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/).
+For Java backend and full-stack opportunities, [email me](mailto:malleshsp162@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/).
