@@ -1,4 +1,4 @@
-[![Mallesh SP · Java Backend Developer · Open interactive portrait](https://mallesh-sp-portfolio.navywand128.chatgpt.site/banner.svg)](https://mallesh-sp-portfolio.navywand128.chatgpt.site/banner)
+[![Mallesh SP · Java Backend Developer · Open interactive portrait](https://mallesh-sp-portfolio.navywand128.chatgpt.site/portrait-banner.gif)](https://mallesh-sp-portfolio.navywand128.chatgpt.site/banner)
 
 [**Portfolio ↗**](https://mallesh-sp-portfolio.navywand128.chatgpt.site/) · [Resume (PDF)](docs/assets/Mallesh-SP-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/) · [Email](mailto:malleshsp162@gmail.com)
 
