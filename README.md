@@ -1,10 +1,10 @@
-[![Mallesh SP · Java Backend Developer · Open interactive portrait](https://mallesh-sp-portfolio.navywand128.chatgpt.site/portrait-banner.gif)](https://mallesh-sp-portfolio.navywand128.chatgpt.site/banner)
+[![Mallesh SP · Java Backend Developer · Open portfolio](https://mallesh-sp-portfolio.netlify.app/portrait-banner.gif)](https://mallesh-sp-portfolio.netlify.app/)
 
-[**Portfolio ↗**](https://mallesh-sp-portfolio.navywand128.chatgpt.site/) · [Resume (PDF)](docs/assets/Mallesh-SP-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/) · [Email](mailto:malleshsp162@gmail.com)
+[**Portfolio ↗**](https://mallesh-sp-portfolio.netlify.app/) · [Resume (PDF)](docs/assets/Mallesh-SP-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mallesh-sp-2b64b0393/) · [Email](mailto:malleshsp162@gmail.com)
 
 ## Hi, I’m Mallesh SP
 
-I build web applications and focus on **Java, REST APIs and MySQL**. I designed the database for a legal AI assistant and worked on a booking system where customers, providers and admins follow the same request from different screens.
+I build web applications with **Java, Spring Boot and SQL**. My projects help students share verifiable assessment results, people find legal information and customers book local services.
 
 I’m studying Information Technology at **M. Kumarasamy College of Engineering**, Karur, graduating in **2028**. I’m open to **Java backend and full-stack developer roles**.
 
@@ -20,7 +20,13 @@ I’m studying Information Technology at **M. Kumarasamy College of Engineering*
 
 I connected a React interface to an AI service through **Node.js and Express REST APIs** and designed the **MySQL schema**. Users can ask a legal question, review the response and look up courts and lawyers.
 
-[**Live demo ↗**](https://nytrix-ai.netlify.app/) · [Sample AI conversation (PDF)](docs/assets/Nytrix-AI-Sample-Chat.pdf) · [Court search](docs/assets/project-screens/nytrix-courts.webp) · [Admin dashboard](docs/assets/project-screens/nytrix-admin-dashboard.webp)
+[**Live demo ↗**](https://nytrix-ai.netlify.app/) · [Source code](https://github.com/Mallesh-sp/NYTRIX-AI) · [Architecture](https://mallesh-sp-portfolio.netlify.app/assets/nytrix-architecture.webp) · [Sample AI conversation (PDF)](docs/assets/Nytrix-AI-Sample-Chat.pdf) · [Court search](docs/assets/project-screens/nytrix-courts.webp) · [Admin dashboard](docs/assets/project-screens/nytrix-admin-dashboard.webp)
+
+### CredoraOne · Skills assessment and verification
+
+I built **Java and Spring Boot REST APIs** that let students share assessment results through a skill passport. Recruiters can verify a certificate by ID or QR code and shortlist candidates. I used **TiDB (MySQL-compatible)** to link results to profiles and keep each recruiter’s shortlist separate.
+
+[**Live demo ↗**](https://credoraone.netlify.app/) · [Architecture](https://mallesh-sp-portfolio.netlify.app/assets/credoraone-architecture.webp) · [Algorithm lab](https://mallesh-sp-portfolio.netlify.app/assets/project-screens/cred-algorithms.jpg) · [SQL playground](https://mallesh-sp-portfolio.netlify.app/assets/project-screens/cred-sql.jpg)
 
 ### LocalLink · Service booking
 
@@ -38,6 +44,8 @@ I built the **web dashboard** for a team project that turns poultry waste into o
 <summary><strong>View project screenshots</strong></summary>
 
 [![NYTRIX AI legal intelligence homepage](docs/assets/project-screens/nytrix.webp)](https://nytrix-ai.netlify.app/)
+
+[![CredoraOne assessment library](https://mallesh-sp-portfolio.netlify.app/assets/project-screens/cred-library.jpg)](https://credoraone.netlify.app/)
 
 [![LocalLink service directory](docs/assets/project-screens/providers.webp)](https://mallesh-locallink.vercel.app/)
 
